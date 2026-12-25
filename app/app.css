@@ -408,6 +408,65 @@ body{
 .footer-pages__link:hover{
     text-decoration: underline;
 }
+/*zahra form*/
+.form-warper{
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    
+}
+.form{
+    background: #f1f1f1;
+    padding: 2rem;
+    border-radius: 12px;
+    height: 30rem;
+    display: flex;
+    justify-content: space-between;
+    flex-direction: column;
+}
+
+.line{
+    background-color: #e0e0e0;
+    height: 6px;
+    border-radius: 50px;
+    margin-bottom: 1rem;
+}
+
+.form-title{
+    margin-bottom: 2rem;
+}
+.input-warper{
+    background: #ffffff;
+    border-radius: 7px;
+    display: flex;
+    align-items: center;
+    gap: 11px;
+    margin-bottom: 1rem;
+}
+
+.input-warper{
+    padding: 5px 16px 5px 16px;
+}
+.button-warper{
+    bottom: 30px;
+    left: 35px;
+    right: 35px;
+    display: flex;
+    justify-content: space-between;
+}
+
+.button{
+    background-color: #4285f4;
+    color: #fff;
+    padding: 10px 16px 10px 16px;
+    border: none;
+    border-radius: 5px;
+    width: 9rem;
+    font-size: 1rem;
+}
+
+
 
 
 
