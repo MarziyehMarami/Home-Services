@@ -36,3 +36,72 @@ ul{
 body{
     font-family: 'Dana';
 }
+/*zahra - header */
+.header{
+    box-shadow: 0 0 1rem rgba(128, 128, 128, 0.275);
+    z-index: 100;
+    left: 0;
+    right: 0;
+    top: 0;
+}
+.nav{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 1rem 0;
+}
+
+.nav__logo{
+    font-family: "Dana";
+    font-size: 2rem;
+    margin: 0;
+}
+
+.menu{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 1rem;
+}
+
+.menu__link--1{
+    border-radius: 8px;
+    padding: 7px;
+    display: flex;
+    align-items: center;
+    gap: 5px;
+}
+
+.menu__link--1:hover{
+    background-color: rgba(240, 240, 240, 0.708);
+    
+}
+
+.menu__link--2{
+    background-color: rgb(235 235 235);
+    border-radius: 8px;
+    padding: 7px;
+}
+
+.menu__link--2:hover{
+    background-color: rgb(205, 205, 205);
+}
+
+.menu__link--3{
+    border: 2px solid rgb(230, 230, 235);
+    border-radius: 8px;
+    padding: 7px;
+}
+.menu__link--3:hover{
+    background-color: rgb(230, 230, 235);
+}
+
+.nav__toggle-icon{
+    display: none;
+    width: 3.8rem;
+    height: 3.8rem;
+    justify-content: center;
+    align-items: center; 
+    cursor: pointer;  
+}
+
