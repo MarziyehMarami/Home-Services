@@ -465,7 +465,97 @@ body{
     width: 9rem;
     font-size: 1rem;
 }
+/*zahra product*/
 
+.section{
+    margin-top: 120px;
+}
+
+
+.product{
+    height: 100%;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+}
+
+.title_product{
+    font-size: 33px;
+    
+}
+
+.price_product{
+    margin-top: 30px;
+    font-size: 20px;
+    margin-bottom: 50px;
+}
+
+.warper_product{
+    display: flex;
+    gap: 20px;
+}
+.link_product--1{
+    background-color: #02b99f;
+    width: 340px;
+    padding: 11px;
+    text-align: center;
+    border-radius: 11px;
+    color: #fff;
+    font-size: 21px;
+}
+.link_product--2{
+    border: 1px solid #02b99f;
+    color: #02b99f;
+    border-radius: 11px;
+    padding: 11px;
+    width: 200px;
+    text-align: center;
+}
+
+
+.info{
+    border-radius: 20px;
+    padding: 20px;
+    box-shadow: -1px 0px 7px #bfbfbf66;
+}
+.info_title--1{
+    margin-bottom: 15px;
+}
+.info_dic{
+    margin-bottom: 25px;
+    font-size: 20px;
+}
+.info_title--2{
+    margin-bottom: 15px;
+}
+.info_menu{
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+
+.price{
+    border-radius: 20px;
+    padding: 20px;
+    box-shadow: -1px 0px 7px #bfbfbf66;
+    margin-top: 30px;
+}
+.price_title--1{
+    margin-bottom: 12px;
+}
+.price_row--1{
+    display: flex;
+    justify-content: space-between;
+    background-color: #ecf3ff;
+    padding: 20px;
+}
+.price_row--2{
+    display: flex;
+    justify-content: space-between;
+    background-color: #f5f5f5;
+    padding: 20px;
+}
 
 
 
