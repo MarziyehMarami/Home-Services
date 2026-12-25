@@ -104,4 +104,115 @@ body{
     align-items: center; 
     cursor: pointer;  
 }
+/*zahra - search section */
+.warper__title{
+    padding: 2rem 0;
+}
+.search-container {
+    display: flex;
+
+    border: 1px solid #e0e0e0;
+    border-radius: 8px;
+    overflow: hidden;
+}
+
+.search-btn {
+    background-color: #4285f4;
+    border: none;
+    padding: 10px;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 8px;
+}
+
+.search-input {
+    flex-grow: 1;
+    border: none;
+    padding: 10px;
+    outline: none;
+    font-size: 14px;
+    color: #333;
+    font-family: 'Dana';
+}
+
+.search-input::placeholder {
+    color: #c0c0c0;
+}
+
+.location {
+    display: flex;
+    align-items: center;
+    padding: 10px;
+    gap: 10rem;
+    border-left: 1px solid #e0e0e0;
+}
+
+.location__warper{
+    display: flex;
+    align-items: center;
+}
+.location span {
+    margin-right: 8px;
+    font-size: 14px;
+    color: #333;
+}
+
+.clear-btn {
+    background: none;
+    border: none;
+    font-size: 18px;
+    color: gray;
+    cursor: pointer;
+    margin-left: 8px;
+    display: flex;
+    align-items: center;
+    border-left: 1px solid rgb(212, 211, 211);
+    padding-left: 8px;
+}
+
+/* icon-card  */
+
+.icon-warper {
+    display: flex;
+    justify-content: center;
+    gap: 50px;
+    overflow-x: auto;
+    padding: 20px;
+    white-space: nowrap;
+    margin-top: 3rem;
+}
+
+.icon-card {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    background-color: #fff;
+    border-radius: 12px;
+    padding: 20px;
+    width: 120px;
+    cursor: pointer;
+    box-shadow: 0 4px 8px rgba(91, 91, 91, 0.1);
+    text-align: center;
+    transition: transform 0.2s ease;
+}
+
+.icon-card img {
+    width: 50px;
+    height: 50px;
+    margin-bottom: 10px;
+}
+
+.icon-card p {
+    margin: 0;
+    font-size: 14px;
+    color: #333;
+}
+
+.icon-card:hover {
+    transform: translateY(-5px);
+    border:1px solid #4285f4;
+}
 
