@@ -1,0 +1,562 @@
+/* CSS codes written by Zahra */
+@import url(grid.css);
+
+@font-face {
+    font-family: 'Dana';
+    src: url('../fonts/Dana-Regular.woff2') format('woff2');
+
+}
+@font-face {
+    font-family: 'Dana-Medium';
+    src: url('../fonts/Dana-Medium.woff22') format('woff2');
+}
+
+/* Reset CSS */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+a {
+    text-decoration: none;
+    color: inherit;
+}
+
+*::before, *::after {
+    box-sizing: inherit;
+}
+
+ul{
+    list-style: none;
+    padding-left: 0;
+    margin: 0;
+}
+
+body{
+    font-family: 'Dana';
+}
+/*zahra - header */
+.header{
+    box-shadow: 0 0 1rem rgba(128, 128, 128, 0.275);
+    z-index: 100;
+    left: 0;
+    right: 0;
+    top: 0;
+}
+.nav{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 1rem 0;
+}
+
+.nav__logo{
+    font-family: "Dana";
+    font-size: 2rem;
+    margin: 0;
+}
+
+.menu{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 1rem;
+}
+
+.menu__link--1{
+    border-radius: 8px;
+    padding: 7px;
+    display: flex;
+    align-items: center;
+    gap: 5px;
+}
+
+.menu__link--1:hover{
+    background-color: rgba(240, 240, 240, 0.708);
+    
+}
+
+.menu__link--2{
+    background-color: rgb(235 235 235);
+    border-radius: 8px;
+    padding: 7px;
+}
+
+.menu__link--2:hover{
+    background-color: rgb(205, 205, 205);
+}
+
+.menu__link--3{
+    border: 2px solid rgb(230, 230, 235);
+    border-radius: 8px;
+    padding: 7px;
+}
+.menu__link--3:hover{
+    background-color: rgb(230, 230, 235);
+}
+
+.nav__toggle-icon{
+    display: none;
+    width: 3.8rem;
+    height: 3.8rem;
+    justify-content: center;
+    align-items: center; 
+    cursor: pointer;  
+}
+/*zahra - search section */
+.warper__title{
+    padding: 2rem 0;
+}
+.search-container {
+    display: flex;
+
+    border: 1px solid #e0e0e0;
+    border-radius: 8px;
+    overflow: hidden;
+}
+
+.search-btn {
+    background-color: #4285f4;
+    border: none;
+    padding: 10px;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 8px;
+}
+
+.search-input {
+    flex-grow: 1;
+    border: none;
+    padding: 10px;
+    outline: none;
+    font-size: 14px;
+    color: #333;
+    font-family: 'Dana';
+}
+
+.search-input::placeholder {
+    color: #c0c0c0;
+}
+
+.location {
+    display: flex;
+    align-items: center;
+    padding: 10px;
+    gap: 10rem;
+    border-left: 1px solid #e0e0e0;
+}
+
+.location__warper{
+    display: flex;
+    align-items: center;
+}
+.location span {
+    margin-right: 8px;
+    font-size: 14px;
+    color: #333;
+}
+
+.clear-btn {
+    background: none;
+    border: none;
+    font-size: 18px;
+    color: gray;
+    cursor: pointer;
+    margin-left: 8px;
+    display: flex;
+    align-items: center;
+    border-left: 1px solid rgb(212, 211, 211);
+    padding-left: 8px;
+}
+
+/* icon-card  */
+
+.icon-warper {
+    display: flex;
+    justify-content: center;
+    gap: 50px;
+    overflow-x: auto;
+    padding: 20px;
+    white-space: nowrap;
+    margin-top: 3rem;
+}
+
+.icon-card {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    background-color: #fff;
+    border-radius: 12px;
+    padding: 20px;
+    width: 120px;
+    cursor: pointer;
+    box-shadow: 0 4px 8px rgba(91, 91, 91, 0.1);
+    text-align: center;
+    transition: transform 0.2s ease;
+}
+
+.icon-card img {
+    width: 50px;
+    height: 50px;
+    margin-bottom: 10px;
+}
+
+.icon-card p {
+    margin: 0;
+    font-size: 14px;
+    color: #333;
+}
+
+.icon-card:hover {
+    transform: translateY(-5px);
+    border:1px solid #4285f4;
+}
+/*zahra service  */
+.head-services{
+    display: flex;
+    justify-content: space-between;
+    margin: 3rem 0;
+}
+
+.head-services__link{
+    color: #4285f4;
+}
+.head-services__title {
+    font-size: 24px;
+    color: #333;
+}
+
+.services-warper {
+    display: flex;
+    justify-content: space-between;
+    gap: 20px;
+}
+
+.service-card {
+    background-color: #fff;
+    border-radius: 8px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+    overflow: hidden;
+    text-align: center;
+    flex: 1;
+}
+
+.service-card img {
+    width: 100%;
+    object-fit: cover;
+}
+
+.service-card h2 {
+    font-size: 18px;
+    margin: 15px 0;
+    color: #555;
+}
+
+.service-card__text {
+    background-color: rgb(242 242 247);
+    padding: 0.70rem;
+    border-radius: 10px;
+    margin: 0 0.50rem 20px 0.50rem;
+    font-size: 16px;
+    color: #777;
+}
+/*zahra popular*/
+.services__title{
+    font-size: 20px;
+    margin: 3rem 0;
+    color: #4285f4;
+}
+
+.services__grid {
+    display: flex;
+    justify-content: space-between;
+    gap: 20px;
+}
+
+.service__card {
+    background-color: #fff;
+    border-radius: 8px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+    overflow: hidden;
+    position: relative;
+    flex: 1;
+}
+
+.service__card img {
+    width: 100%;
+    object-fit: cover;
+}
+
+.service__card h2 {
+    font-size: 16px;
+    margin: 10px;
+    text-align: center;
+}
+
+.service__card .overlay {
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    background-color: rgba(0, 0, 0, 0.6);
+    color: #fff;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    opacity: 0;
+    transition: opacity 0.3s ease;
+}
+
+.service__card:hover .overlay {
+    opacity: 1;
+}
+
+.service__card .overlay span {
+    font-size: 18px;
+}
+/*zahra about section*/
+.about{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-top: 3rem;
+    background-color: #fff;
+    border-radius: 15px;
+    box-shadow: 0 1px 10px rgba(0, 0, 0, 0.1);
+    padding: 2rem;
+}
+.about__text{
+    color: #878585;
+}
+.about__link{
+    color: #4285f4;
+    border: 1px solid #4285f4;
+    padding: 1rem;
+    border-radius: 10px;
+    width: 28rem;
+    text-align: center;
+    font-size: 18px;
+}
+/*zahra footer*/
+.footer{
+    border-top-left-radius: 10rem;
+    border-top-right-radius: 10rem;
+    padding-bottom: 1rem;
+}
+.footer > .container{
+    padding-top: 7rem;
+}
+.footer__title{
+    font-size: 1.8rem;
+    margin-bottom: 1rem;
+}
+.footer__scroll{
+    width: 5rem;
+    height: 5rem;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    border-radius: 2rem;
+    position: absolute;
+    right: 0;
+    top: -2.5rem;
+    left: 0;
+    margin: 0 auto;
+    box-shadow: 0 0 1rem rgba(59, 55, 53, 0.05);
+}
+
+.footer__grid{
+    display: flex;
+    justify-content: space-between;
+    padding-top: 2rem;
+    border-top: 1px solid rgb(185, 185, 185);
+}
+/*zahra footer left*/
+.footer__left{
+    max-width: 60rem;
+}
+.footer-content{
+    margin-bottom: 2rem;
+}
+.footer-app{
+    display: flex;
+    gap: 20px;
+}
+/*zahra footer right*/
+.footer__right{
+    display: flex;
+    flex-wrap: wrap;
+    margin-bottom: 2rem;
+}
+.footer-list{
+    width: 16rem;
+    margin-left: 1rem;
+    margin-bottom: 1rem;
+}
+.footer-pages__item{
+    margin-bottom: 0.70rem;
+}
+.footer-pages__link{
+    color: #787878;
+    font-size: 18px;
+}
+.footer-pages__link:hover{
+    text-decoration: underline;
+}
+/*zahra form*/
+.form-warper{
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    
+}
+.form{
+    background: #f1f1f1;
+    padding: 2rem;
+    border-radius: 12px;
+    height: 30rem;
+    display: flex;
+    justify-content: space-between;
+    flex-direction: column;
+}
+
+.line{
+    background-color: #e0e0e0;
+    height: 6px;
+    border-radius: 50px;
+    margin-bottom: 1rem;
+}
+
+.form-title{
+    margin-bottom: 2rem;
+}
+.input-warper{
+    background: #ffffff;
+    border-radius: 7px;
+    display: flex;
+    align-items: center;
+    gap: 11px;
+    margin-bottom: 1rem;
+}
+
+.input-warper{
+    padding: 5px 16px 5px 16px;
+}
+.button-warper{
+    bottom: 30px;
+    left: 35px;
+    right: 35px;
+    display: flex;
+    justify-content: space-between;
+}
+
+.button{
+    background-color: #4285f4;
+    color: #fff;
+    padding: 10px 16px 10px 16px;
+    border: none;
+    border-radius: 5px;
+    width: 9rem;
+    font-size: 1rem;
+}
+/*zahra product*/
+
+.section{
+    margin-top: 120px;
+}
+
+
+.product{
+    height: 100%;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+}
+
+.title_product{
+    font-size: 33px;
+    
+}
+
+.price_product{
+    margin-top: 30px;
+    font-size: 20px;
+    margin-bottom: 50px;
+}
+
+.warper_product{
+    display: flex;
+    gap: 20px;
+}
+.link_product--1{
+    background-color: #02b99f;
+    width: 340px;
+    padding: 11px;
+    text-align: center;
+    border-radius: 11px;
+    color: #fff;
+    font-size: 21px;
+}
+.link_product--2{
+    border: 1px solid #02b99f;
+    color: #02b99f;
+    border-radius: 11px;
+    padding: 11px;
+    width: 200px;
+    text-align: center;
+}
+
+
+.info{
+    border-radius: 20px;
+    padding: 20px;
+    box-shadow: -1px 0px 7px #bfbfbf66;
+}
+.info_title--1{
+    margin-bottom: 15px;
+}
+.info_dic{
+    margin-bottom: 25px;
+    font-size: 20px;
+}
+.info_title--2{
+    margin-bottom: 15px;
+}
+.info_menu{
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+
+.price{
+    border-radius: 20px;
+    padding: 20px;
+    box-shadow: -1px 0px 7px #bfbfbf66;
+    margin-top: 30px;
+}
+.price_title--1{
+    margin-bottom: 12px;
+}
+.price_row--1{
+    display: flex;
+    justify-content: space-between;
+    background-color: #ecf3ff;
+    padding: 20px;
+}
+.price_row--2{
+    display: flex;
+    justify-content: space-between;
+    background-color: #f5f5f5;
+    padding: 20px;
+}
+
+
+
+
