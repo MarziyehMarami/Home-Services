@@ -376,6 +376,17 @@ body{
     padding-top: 2rem;
     border-top: 1px solid rgb(185, 185, 185);
 }
+/*zahra footer left*/
+.footer__left{
+    max-width: 60rem;
+}
+.footer-content{
+    margin-bottom: 2rem;
+}
+.footer-app{
+    display: flex;
+    gap: 20px;
+}
 
 
 
