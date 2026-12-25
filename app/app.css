@@ -1,0 +1,38 @@
+/* CSS codes written by Zahra */
+@import url(grid.css);
+
+@font-face {
+    font-family: 'Dana';
+    src: url('../fonts/Dana-Regular.woff2') format('woff2');
+
+}
+@font-face {
+    font-family: 'Dana-Medium';
+    src: url('../fonts/Dana-Medium.woff22') format('woff2');
+}
+
+/* Reset CSS */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+a {
+    text-decoration: none;
+    color: inherit;
+}
+
+*::before, *::after {
+    box-sizing: inherit;
+}
+
+ul{
+    list-style: none;
+    padding-left: 0;
+    margin: 0;
+}
+
+body{
+    font-family: 'Dana';
+}
