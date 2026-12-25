@@ -319,3 +319,28 @@ body{
 .service__card .overlay span {
     font-size: 18px;
 }
+/*zahra about section*/
+.about{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-top: 3rem;
+    background-color: #fff;
+    border-radius: 15px;
+    box-shadow: 0 1px 10px rgba(0, 0, 0, 0.1);
+    padding: 2rem;
+}
+.about__text{
+    color: #878585;
+}
+.about__link{
+    color: #4285f4;
+    border: 1px solid #4285f4;
+    padding: 1rem;
+    border-radius: 10px;
+    width: 28rem;
+    text-align: center;
+    font-size: 18px;
+}
+
+
